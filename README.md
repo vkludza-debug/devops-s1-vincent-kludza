@@ -10,7 +10,7 @@ Petit dépot de projet pour appliquer les acquis Git et collaboration.
 
 3 Commandes de démarrage
 
-git clone <lien-du-dept-distant>
+git clone https://github.com/vkludza-debug/devops-s1-vincent-kludza.git
 cd devops-s1-vincent-kludza
 git status
 git log --graph --online --all --decorate
